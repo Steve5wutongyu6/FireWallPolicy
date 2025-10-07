@@ -1,0 +1,91 @@
+# MIUI 安装检查
+api.installer.xiaomi.com
+
+# miui系统更新
+update.miui.com
+
+#OneTrack & Analytics & Ad
+tracking.miui.com
+data.mistat.xiaomi.com
+diagnosis.ad.xiaomi.com
+log.ad.xiaomi.com
+m.track.ad.xiaomi.com
+sdkconfig.ad.xiaomi.com
+
+# 小爱相关业务
+*.ai.xiaomi.com
+
+# 小米安全业务
+mazu.sec.miui.com
+
+# avl
+miui-fxcse.avlyun.com
+sdkconf.avlyun.com
+sdkconf.avlyun.com
+miav-cse.avlyun.com
+update.avlyun.sec.miui.com
+ixav-cse.avlyun.com
+logupdate.avlyun.sec.miui.com
+
+# 流量更新、病毒白名单
+api.sec.miui.com
+
+#权限云控 好像只针对部分机型？
+auth.be.sec.miui.com
+
+#反诈
+flash.sec.miui.com
+
+#快应用
+api.hybrid.xiaomi.com
+
+#浏览器 热点下滑等
+o2o.api.xiaomi.com
+api.browser.miui.com
+ssl-cdn.static.browser.mi-img.com
+security.browser.miui.com
+hot.browser.miui.com
+r.browser.miui.com
+hd.browser.miui.com
+c3-cache.browser.miui.com
+api-ipv4.browser.miui.com
+
+
+# 系统应用检查更新 e.g 下载管理
+api.developer.xiaomi.com
+
+#  云控???
+qsb.browser.miui.srv
+rom.pt.miui.srv
+ccc.sys.miui.com
+jupiter.sys.miui.com
+metok.sys.miui.com
+
+# unknown
+data.sec.miui.com
+
+#此处主要屏蔽小米云扫描组件
+log.avlyun.sec.intl.miui.com
+update.avlyun.sec.miui.com
+ixav-cse.avlyun.com
+logupdate.avlyun.sec.miui.com
+miui-fxcse.avlyun.com
+sdkconf.avlyun.com
+sdkconf.avlyun.com
+miav-cse.avlyun.com
+miav-cse.avlyun.com
+api.installer.xiaomi.com
+tmfsdk.m.qq.com
+a0.app.xiaomi.com
+
+#禁用后将无法云扫描病毒
+etl-xlmc-ssl.sandai.net
+cn.app.chat.xiaomi.net
+#疑似云盘，自行决定
+#pdc.micloud.xiaomi.net
+a.hl.mi.com
+#禁用后可能会导致小米浏览器无法下载APK，因为有垃圾推广安装
+idm.api.io.mi.com
+api.jr.mi.com
+ssl-cdn.static.browser.mi-img.com
+flash.sec.miui.com
